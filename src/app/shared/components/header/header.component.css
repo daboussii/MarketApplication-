@@ -1,0 +1,36 @@
+nav {
+  background: linear-gradient(to right, #950b0b, #440606);
+  color: #FFF;
+}
+
+.content {
+  display: flex;
+  justify-content: space-between; /* Sépare Market et les éléments de navigation */
+  align-items: center;
+  padding: 10px 20px; /* Ajuste l'espace autour du contenu */
+}
+
+.logo {
+  margin-left: 20px; /* Déplace "Market" légèrement à droite */
+  font-size: 24px; /* Ajuste la taille du texte du logo */
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  justify-content: flex-start; /* Aligne les éléments à gauche */
+  margin: 0;
+}
+
+li {
+  cursor: pointer;
+  font-size: 22px;
+  color: #FFF;
+  text-decoration: none;
+  margin-right: 20px; /* Espace entre les éléments */
+}
+
+/* Optionnel: Si vous souhaitez déplacer Cart à gauche, ajoutez un margin-left */
+ul li:last-child {
+  margin-left: 50px; /* Ajustez la valeur selon vos besoins */
+}

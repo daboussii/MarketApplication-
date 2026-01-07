@@ -1,0 +1,61 @@
+/* Style général pour le formulaire */
+form {
+    width: 100%;
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Style des labels */
+  form label {
+    display: block;
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 8px;
+  }
+  
+  /* Style des champs de saisie (input) */
+  form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    color: #333;
+  }
+  
+  /* Style des champs de saisie au focus */
+
+  
+  h1 {
+    text-align: center; /* Centre le texte horizontalement */
+    margin-top: 50px; /* Ajoute un peu d'espace au-dessus */
+  }
+  
+
+  
+
+  
+  /* Responsive design pour petits écrans */
+  @media (max-width: 480px) {
+    form {
+      padding: 15px;
+      margin: 20px;
+    }
+  
+    form label {
+      font-size: 14px;
+    }
+  
+    form input,
+    app-login-button {
+      font-size: 14px;
+      padding: 10px;
+    }
+  }
+  

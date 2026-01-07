@@ -1,0 +1,12 @@
+<nav> 
+  <div class="container">
+    <div class="content">
+      <h2 class="logo">Market</h2>
+      <ul>
+        <li *ngIf="isLoggedIn" routerLink="/products">Products</li>
+        <li *ngIf="isLoggedIn" routerLink="/cart">Cart</li>
+        <li routerLink="/login">Login</li>
+      </ul>
+    </div>
+   </div>
+</nav>
